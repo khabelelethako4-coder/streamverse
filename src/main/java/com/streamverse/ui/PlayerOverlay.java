@@ -65,6 +65,10 @@ public class PlayerOverlay extends StackPane {
     private final CustomButton playPause = Buttons.playPause(null);
     private final CustomButton muteBtn = Buttons.mute(null);
     private final CustomButton fullBtn = Buttons.fullScreen(null);
+    private HBox header;
+    private HBox controls;
+    private VBox panel;
+    private boolean fullscreenLayout = false;
     private final StackPane flash = new StackPane();
     private final StackPane skipFlash = new StackPane();
     private final Icon skipFlashIcon = new Icon(Icon.FORWARD_10, 44, Color.WHITE);
@@ -95,7 +99,7 @@ public class PlayerOverlay extends StackPane {
         CustomButton closeBtn = Buttons.close(this::close);
         Region spacer = new Region();
         HBox.setHgrow(spacer, Priority.ALWAYS);
-        HBox header = new HBox(12, titles, spacer, closeBtn);
+        header = new HBox(12, titles, spacer, closeBtn);
         header.setAlignment(Pos.CENTER_LEFT);
 
         // ---------------- video area
@@ -152,7 +156,7 @@ public class PlayerOverlay extends StackPane {
         CustomButton nextBtn = Buttons.next(this::playNext);
         CustomButton rewindBtn = Buttons.rewind10(() -> skip(-10));
         CustomButton forwardBtn = Buttons.forward10(() -> skip(10));
-        HBox controls = new HBox(10, playPause, rewindBtn, forwardBtn, nextBtn, seekBar, timeLabel, heartBtn, muteBtn, ytBtn, fullBtn);
+        controls = new HBox(10, playPause, rewindBtn, forwardBtn, nextBtn, seekBar, timeLabel, heartBtn, muteBtn, ytBtn, fullBtn);
         controls.setAlignment(Pos.CENTER);
         controls.setPadding(new Insets(10, 0, 4, 0));
         seekBar.setOnSeek(player::seekFraction);
@@ -161,7 +165,7 @@ public class PlayerOverlay extends StackPane {
         blurb.setTextFill(Theme.MUTED);
         blurb.setWrapText(true);
 
-        VBox panel = new VBox(10, header, videoBox, controls, blurb);
+        panel = new VBox(10, header, videoBox, controls, blurb);
         panel.setAlignment(Pos.TOP_LEFT);
         panel.prefWidthProperty().bind(videoBox.prefWidthProperty());
         panel.maxWidthProperty().bind(videoBox.prefWidthProperty());
@@ -174,7 +178,13 @@ public class PlayerOverlay extends StackPane {
         autosave.setCycleCount(Animation.INDEFINITE);
         autosave.play();
         sceneProperty().addListener((o, a, scene) -> {
-            if (scene != null) scene.addEventFilter(KeyEvent.KEY_PRESSED, this::onKey);
+            if (scene != null) {
+                scene.addEventFilter(KeyEvent.KEY_PRESSED, this::onKey);
+                if (scene.getWindow() instanceof Stage stage) {
+                    stage.fullScreenProperty().addListener((v, was, isFull) -> applyFullScreenLayout(isFull));
+                    applyFullScreenLayout(stage.isFullScreen());
+                }
+            }
         });
     }
 
@@ -284,8 +294,23 @@ public class PlayerOverlay extends StackPane {
 
     private double videoWidth() {
         double w = getWidth(), h = getHeight();
+        if (fullscreenLayout) {
+            double byFullscreenHeight = (h - 70) * 16.0 / 9.0;
+            return Math.max(480, Math.min(w * 0.98, byFullscreenHeight));
+        }
         double byHeight = (h - 190) * 16.0 / 9.0;     // leave room for header, controls, blurb
         return Math.max(480, Math.min(w * 0.90, byHeight));
+    }
+
+    private void applyFullScreenLayout(boolean fullscreen) {
+        fullscreenLayout = fullscreen;
+        header.setVisible(!fullscreen);
+        header.setManaged(!fullscreen);
+        blurb.setVisible(!fullscreen);
+        blurb.setManaged(!fullscreen);
+        panel.setSpacing(fullscreen ? 4 : 10);
+        panel.setStyle(fullscreen ? "-fx-background-color: black;" : "");
+        fullBtn.setIconPath(fullscreen ? Icon.EXIT_FULLSCREEN : Icon.FULLSCREEN);
     }
 
     private void buildErrorPane() {

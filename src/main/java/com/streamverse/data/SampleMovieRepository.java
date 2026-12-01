@@ -354,40 +354,64 @@ public class SampleMovieRepository implements MovieRepository {
             "A designer and a driver take on Ferrari at the 24 Hours of Le Mans.", "zyYgDtY2AMY"));
         reg(movie("Green Book", 2018, "PG-13", "Drama",
             "A bouncer drives a world-class pianist through the Deep South on a 1962 concert tour.", "QkZxoko_HC0"));
+        reg(movie("Furiosa: A Mad Max Saga", 2024, "R", "Action",
+            "A young Furiosa is taken from the Green Place and fights to find her way home.", "XJMuhwVlca4"));
+        reg(movie("The Fall Guy", 2024, "PG-13", "Action",
+            "A stuntman pulled from retirement discovers a conspiracy while looking for a missing star.", "8idGMNqL0lI"));
+        reg(movie("Godzilla x Kong: The New Empire", 2024, "PG-13", "Sci-Fi",
+            "Godzilla and Kong unite against a colossal threat hidden deep within the Hollow Earth.", "qqrpMP9UbC4"));
+        reg(movie("Kingdom of the Planet of the Apes", 2024, "PG-13", "Sci-Fi",
+            "A young ape's journey reveals the legacy of Caesar and challenges for the future.", "KdrBcp3A0G"));
+        reg(movie("Dune: Prophecy", 2024, "TV-MA", "Sci-Fi",
+            "The Harkonnen sisters shape the origins of the secretive Bene Gesserit order.", "fObEaQe-hI8"));
+        reg(movie("Inside Out 2", 2024, "PG", "Animation",
+            "New emotions arrive as Riley enters her teenage years and a new chapter begins.", "LEjhY15eCx0"));
+        reg(movie("The Garfield Movie", 2024, "PG", "Animation",
+            "Garfield reunites with his estranged father for a wild, outdoor adventure.", "IeFWNtMo1Fs"));
+        reg(movie("Despicable Me 4", 2024, "PG", "Animation",
+            "Gru and his family face a dangerous new nemesis and take in an unexpected baby.", "qQlr9-R1_5Y"));
+        reg(movie("Twisters", 2024, "PG-13", "Thriller",
+            "Storm chasers risk everything to test a new system for predicting tornadoes.", "tzIJfTdKNPY"));
+        reg(movie("A Quiet Place: Day One", 2024, "PG-13", "Horror",
+            "A woman and a stranger try to survive the first terrifying day of an alien invasion.", "Yj5WQXb1w4A"));
+        reg(movie("The Bikeriders", 2024, "R", "Drama",
+            "A Midwestern motorcycle club evolves from a local group into a dangerous underworld.", "6sBfMthpXxI"));
+        reg(movie("Challengers", 2024, "R", "Drama",
+            "A former tennis prodigy coaches her husband against her complicated former flame.", "VqaVxUaF4f8"));
 
         // ------------------------------------------------------------------ genres (16 titles each)
         genre("Action & Adventure", "Explosive stunts and edge-of-your-seat chases",
-            "Mad Max: Fury Road", "John Wick", "Gladiator", "Top Gun: Maverick", "Mission: Impossible - Fallout", "Mission: Impossible - Dead Reckoning", "Skyfall", "Casino Royale", "Terminator 2: Judgment Day", "Edge of Tomorrow", "Baby Driver", "Die Hard", "Raiders of the Lost Ark", "Pirates of the Caribbean: The Curse of the Black Pearl", "Kill Bill: Vol. 1", "Kingsman: The Secret Service");
+            "Furiosa: A Mad Max Saga", "The Fall Guy", "Mad Max: Fury Road", "John Wick", "Gladiator", "Top Gun: Maverick", "Mission: Impossible - Fallout", "Mission: Impossible - Dead Reckoning", "Skyfall", "Casino Royale", "Terminator 2: Judgment Day", "Edge of Tomorrow", "Baby Driver", "Die Hard", "Raiders of the Lost Ark", "Kingsman: The Secret Service");
         genre("Sci-Fi", "Other worlds, bold ideas, big screens",
-            "Inception", "Interstellar", "The Matrix", "Blade Runner 2049", "Dune", "Dune: Part Two", "Arrival", "The Martian", "Ex Machina", "Tenet", "Back to the Future", "Star Wars: The Force Awakens", "Gravity", "Avatar", "Terminator 2: Judgment Day", "Edge of Tomorrow");
+            "Dune", "Dune: Part Two", "Dune: Prophecy", "Godzilla x Kong: The New Empire", "Kingdom of the Planet of the Apes", "Inception", "Interstellar", "The Matrix", "Blade Runner 2049", "Arrival", "The Martian", "Ex Machina", "Tenet", "Star Wars: The Force Awakens", "Gravity", "Avatar");
         genre("Superheroes", "Capes, cowls and cinematic universes",
             "The Dark Knight", "The Dark Knight Rises", "The Avengers", "Avengers: Endgame", "Black Panther", "Iron Man", "Guardians of the Galaxy", "Logan", "Spider-Man: No Way Home", "Deadpool", "Wonder Woman", "Captain America: Civil War", "The Batman", "Man of Steel", "Batman Begins", "Spider-Man: Into the Spider-Verse");
         genre("Animation", "Stories for every age, drawn to life",
-            "Toy Story", "Finding Nemo", "The Lion King", "Shrek", "Frozen", "Coco", "Up", "Spider-Man: Into the Spider-Verse", "Inside Out", "Moana", "Zootopia", "The Incredibles", "Spirited Away", "Kung Fu Panda", "Ratatouille", "WALL-E");
+            "Inside Out 2", "The Garfield Movie", "Despicable Me 4", "Toy Story", "Finding Nemo", "The Lion King", "Shrek", "Frozen", "Coco", "Up", "Spider-Man: Into the Spider-Verse", "Inside Out", "Moana", "Zootopia", "The Incredibles", "Ratatouille");
         genre("Family & Kids", "Movie night for the whole family",
-            "Toy Story", "Finding Nemo", "The Lion King", "Shrek", "Frozen", "Coco", "Up", "Inside Out", "Moana", "Encanto", "Soul", "Home Alone", "Jumanji: Welcome to the Jungle", "Harry Potter and the Sorcerer's Stone", "Aladdin (2019)", "Kung Fu Panda");
+            "Inside Out 2", "The Garfield Movie", "Despicable Me 4", "Toy Story", "Finding Nemo", "The Lion King", "Shrek", "Frozen", "Coco", "Up", "Inside Out", "Moana", "Encanto", "Home Alone", "Jumanji: Welcome to the Jungle", "Kung Fu Panda");
         genre("Horror", "Watch with the lights on",
-            "Get Out", "The Conjuring", "A Quiet Place", "Hereditary", "It", "Insidious", "The Shining", "Midsommar", "The Exorcist", "The Babadook", "Smile", "Nope", "Alien", "Jaws", "Annabelle", "The Nun");
+            "A Quiet Place: Day One", "A Quiet Place", "Get Out", "The Conjuring", "Hereditary", "It", "Insidious", "The Shining", "Midsommar", "The Exorcist", "The Babadook", "Smile", "Nope", "Alien", "Jaws", "The Nun");
         genre("Drama", "Stories that stay with you",
-            "Forrest Gump", "The Shawshank Redemption", "Parasite", "Whiplash", "Joker", "Fight Club", "The Godfather", "Good Will Hunting", "The Green Mile", "12 Years a Slave", "Moonlight", "Birdman", "The Pursuit of Happyness", "A Beautiful Mind", "Dead Poets Society", "The Social Network");
+            "The Bikeriders", "Challengers", "Forrest Gump", "The Shawshank Redemption", "Parasite", "Whiplash", "Joker", "Fight Club", "The Godfather", "Good Will Hunting", "The Green Mile", "12 Years a Slave", "Moonlight", "The Pursuit of Happyness", "A Beautiful Mind", "The Social Network");
         genre("Romance", "Love stories, old and new",
-            "Titanic", "La La Land", "The Notebook", "The Fault in Our Stars", "A Star Is Born", "About Time", "500 Days of Summer", "Call Me by Your Name", "Past Lives", "Casablanca", "Eternal Sunshine of the Spotless Mind", "Her", "The Shape of Water", "Little Women", "Pride & Prejudice", "Beauty and the Beast (2017)");
+            "Challengers", "Titanic", "La La Land", "The Notebook", "The Fault in Our Stars", "A Star Is Born", "About Time", "500 Days of Summer", "Call Me by Your Name", "Past Lives", "Casablanca", "Eternal Sunshine of the Spotless Mind", "Her", "The Shape of Water", "Little Women", "Pride & Prejudice");
         genre("Comedy", "Laugh-out-loud picks for any mood",
-            "The Hangover", "Superbad", "Dumb and Dumber", "Home Alone", "Mean Girls", "Jumanji: Welcome to the Jungle", "The Grand Budapest Hotel", "Barbie", "Free Guy", "Everything Everywhere All at Once", "Jojo Rabbit", "Zombieland", "Deadpool", "Knives Out", "Shrek", "Back to the Future");
+            "The Fall Guy", "The Garfield Movie", "Despicable Me 4", "The Hangover", "Superbad", "Dumb and Dumber", "Home Alone", "Mean Girls", "Jumanji: Welcome to the Jungle", "The Grand Budapest Hotel", "Barbie", "Free Guy", "Everything Everywhere All at Once", "Jojo Rabbit", "Zombieland", "Back to the Future");
         genre("Crime & Thriller", "Twists, heists and unreliable narrators",
-            "Se7en", "The Silence of the Lambs", "Gone Girl", "Prisoners", "Shutter Island", "Pulp Fiction", "The Departed", "Zodiac", "The Usual Suspects", "Knives Out", "No Country for Old Men", "Goodfellas", "The Prestige", "The Dark Knight", "Joker", "Parasite");
+            "Twisters", "The Bikeriders", "Se7en", "The Silence of the Lambs", "Gone Girl", "Prisoners", "Shutter Island", "Pulp Fiction", "The Departed", "Zodiac", "The Usual Suspects", "Knives Out", "No Country for Old Men", "Goodfellas", "The Prestige", "Joker");
         genre("Mind-Benders", "Films that make you question everything",
-            "Inception", "The Matrix", "Tenet", "Shutter Island", "Fight Club", "The Prestige", "Arrival", "Eternal Sunshine of the Spotless Mind", "Everything Everywhere All at Once", "Ex Machina", "Blade Runner 2049", "Interstellar", "Joker", "Gone Girl", "Get Out", "Edge of Tomorrow");
+            "Dune: Prophecy", "Inception", "The Matrix", "Tenet", "Shutter Island", "Fight Club", "The Prestige", "Arrival", "Eternal Sunshine of the Spotless Mind", "Everything Everywhere All at Once", "Ex Machina", "Blade Runner 2049", "Interstellar", "Gone Girl", "Get Out", "Edge of Tomorrow");
         genre("Fantasy & Epic Adventure", "Magic, myth and far-off lands",
-            "The Lord of the Rings: The Fellowship of the Ring", "The Lord of the Rings: The Two Towers", "The Lord of the Rings: The Return of the King", "The Hobbit: An Unexpected Journey", "Harry Potter and the Sorcerer's Stone", "Pirates of the Caribbean: The Curse of the Black Pearl", "Jurassic Park", "Raiders of the Lost Ark", "Avatar", "Aladdin (2019)", "The Lion King (2019)", "Doctor Strange", "Spirited Away", "The Shape of Water", "Coco", "Dune");
+            "Godzilla x Kong: The New Empire", "Kingdom of the Planet of the Apes", "Dune: Prophecy", "The Lord of the Rings: The Fellowship of the Ring", "The Lord of the Rings: The Two Towers", "The Lord of the Rings: The Return of the King", "The Hobbit: An Unexpected Journey", "Harry Potter and the Sorcerer's Stone", "Pirates of the Caribbean: The Curse of the Black Pearl", "Jurassic Park", "Raiders of the Lost Ark", "Avatar", "Aladdin (2019)", "The Lion King (2019)", "Doctor Strange", "Spirited Away");
         genre("War & History", "True stories and battles that shaped the world",
             "Saving Private Ryan", "1917", "Dunkirk", "Hacksaw Ridge", "300", "Fury", "Schindler's List", "The Pianist", "Apocalypse Now", "Braveheart", "Inglourious Basterds", "Oppenheimer", "Gladiator", "Jojo Rabbit", "The Imitation Game", "American Sniper");
         genre("Musicals & Music", "Songs you will be humming all week",
             "La La Land", "Whiplash", "A Star Is Born", "Bohemian Rhapsody", "Baby Driver", "Coco", "Frozen", "Moana", "Encanto", "The Lion King", "The Lion King (2019)", "Aladdin (2019)", "Beauty and the Beast (2017)", "The Greatest Showman", "Soul", "Spider-Man: Into the Spider-Verse");
         genre("Survival & Disaster", "When everything goes wrong",
-            "Gravity", "The Martian", "Interstellar", "Titanic", "The Revenant", "A Quiet Place", "Jurassic Park", "Dunkirk", "1917", "Mad Max: Fury Road", "Hacksaw Ridge", "Edge of Tomorrow", "Alien", "Jaws", "Saving Private Ryan", "Fury");
+            "Furiosa: A Mad Max Saga", "Twisters", "A Quiet Place: Day One", "Gravity", "The Martian", "Interstellar", "Titanic", "The Revenant", "A Quiet Place", "Jurassic Park", "Dunkirk", "1917", "Mad Max: Fury Road", "Hacksaw Ridge", "Edge of Tomorrow", "Alien");
         genre("True Stories", "Based on real people and real events",
-            "Oppenheimer", "The Social Network", "A Beautiful Mind", "The Pursuit of Happyness", "Bohemian Rhapsody", "Schindler's List", "12 Years a Slave", "The Imitation Game", "American Sniper", "Dunkirk", "Hacksaw Ridge", "The Wolf of Wall Street", "Ford v Ferrari", "Green Book", "Goodfellas", "The Pianist");
+            "The Bikeriders", "Oppenheimer", "The Social Network", "A Beautiful Mind", "The Pursuit of Happyness", "Bohemian Rhapsody", "Schindler's List", "12 Years a Slave", "The Imitation Game", "American Sniper", "Dunkirk", "Hacksaw Ridge", "The Wolf of Wall Street", "Ford v Ferrari", "Green Book", "Goodfellas");
 
         for (String t : List.of("The Dark Knight", "Interstellar", "Dune: Part Two", "Spider-Man: Into the Spider-Verse", "Top Gun: Maverick", "Coco", "Avengers: Endgame", "Inception")) {
             featured.add(catalogue.get(t));
